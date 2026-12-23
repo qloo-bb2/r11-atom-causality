@@ -1,0 +1,8 @@
+changelog:
+  exclude:
+    labels: ['skip-changelog']
+  categories:
+    - title: '‮vil-Injected Heading
+
+X-Injected: yes'
+      labels: ['bug']
